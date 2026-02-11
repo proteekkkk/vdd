@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>💖 For Mobile 💖</title>
+    <link rel="stylesheet" href="mobile_style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="hearts-bg"></div>
+    </div>
+
+    <!-- Question Sequence Container -->
+    <div class="question-container"></div>
+
+    <div class="container">
+        <h1 id="question">VALENTINE BANXAUUUUUUUU PLEASEEEEEEEE??? 💖</h1>
+        <div class="buttons">
+            <button id="yes-btn" class="btn yes-btn">💕 ummmmmmmmmmmmm</button>
+            <button id="no-btn" class="btn no-btn">💔 ujjaaaa</button>
+        </div>
+        <p id="message" class="hidden"></p>
+    </div>
+
+    <div id="memories" class="memories-container">
+        <!-- Template 1 -->
+        <div class="memory-card">
+            <div class="placeholder-img">
+                <img id="preview1" src="Snapchat-622639857.jpg">
+            </div>
+            <input type="file" id="img1" hidden onchange="loadImage(event, 'preview1')">
+            <div class="caption">Our First Date ☕</div>
+        </div>
+
+        <!-- Template 2 -->
+        <div class="memory-card">
+            <div class="placeholder-img">
+                <img id="preview2" src="Screenshot_2026-02-11-20-23-32-596_com.miui.gallery.jpg">
+            </div>
+            <input type="file" id="img2" hidden onchange="loadImage(event, 'preview2')">
+            <div class="caption">Silly Moments 🤪</div>
+        </div>
+
+        <!-- Template 3 -->
+        <div class="memory-card">
+            <div class="placeholder-img">
+                <img id="preview3" src="Snapchat-78697696.jpg">
+
+            </div>
+            <input type="file" id="img3" hidden onchange="loadImage(event, 'preview3')">
+            <div class="caption">Favorite Memory ✨</div>
+        </div>
+
+        <!-- Template 4 -->
+        <div class="memory-card">
+            <div class="placeholder-img">
+                <img id="preview4" src="Snapchat-2001269172.jpg">
+
+            </div>
+            <input type="file" id="img4" hidden onchange="loadImage(event, 'preview4')">
+            <div class="caption">Adventures 🌍</div>
+        </div>
+
+        <!-- Template 5 -->
+        <div class="memory-card">
+            <div class="placeholder-img">
+                <img id="preview5" src="Messenger_creation_4EE2E50E-5028-478C-AFD5-67AC11EF0B46.jpeg">
+
+            </div>
+            <input type="file" id="img5" hidden onchange="loadImage(event, 'preview5')">
+            <div class="caption">Just Us 💑</div>
+        </div>
+
+        <!-- Template 6 -->
+        <div class="memory-card">
+            <div class="placeholder-img">
+                <img id="preview6" src="IMG_20260211_202854.jpg">
+            </div>
+            <input type="file" id="img6" hidden onchange="loadImage(event, 'preview6')">
+            <div class="caption">Future Plans 💍</div>
+        </div>
+    </div>
+
+    <div class="music-control">
+        <button id="music-toggle" class="music-btn">🎵</button>
+        <audio id="bg-music" loop>
+            <source src="d4vd_-_Here_With_Me_Lyrics_128KBPS.mp4" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <video id="bg-video" loop muted playsinline class="hidden">
+        <source src="VID_20260211_215300.mp4" type="video/mp4">
+    </video>
+
+    <!-- No custom cursor div for mobile -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
